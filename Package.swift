@@ -16,7 +16,7 @@ let package = Package(
     targets: [
         .target(name: "SmartechBaseSPM"),
         .binaryTarget(name: "Smartech",
-                      url: "https://github.com/NetcoreSolutions/SmartechBaseSPM/releases/download/3.9.0/Smartech.xcframework.zip",
-                     checksum: "d31038ee96a7bb98b9ed5a0eea0cbefb72d9fcf095942bc36856227159a55d85")
+                      url: "https://github.com/NetcoreSolutions/SmartechBaseSPM/releases/download/3.9.1/Smartech.xcframework.zip",
+                     checksum: "8a26a5ac21da4c7f4a015826924f37c1250cb483ccd3bccb387d40c30df6ddfe")
     ]
 )
